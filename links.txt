@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asesoría Comercio Internacional | Broker Expert</title>
+    <meta name="description" content="Servicios profesionales de asesoría en comercio internacional y brokeraje. Expertos en operaciones de importación/exportación.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="container nav-container">
+                <div class="logo">
+                    <h2>GlobalTrade Advisor</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#testimonios">Testimonios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Especialista en <span class="highlight">Comercio Internacional</span><br>
+                    y Brokeraje Operativo
+                </h1>
+                <p class="hero-description">
+                    Transformo la complejidad del comercio internacional en oportunidades de negocio. 
+                    Con 10+ años de experiencia, ayudo empresas a expandirse globalmente con estrategias 
+                    efectivas y operaciones eficientes.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn btn-primary">Agendar Consulta</a>
+                    <a href="#servicios" class="btn btn-secondary">Ver Servicios</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>150+</h3>
+                        <p>Operaciones Exitosas</p>
+                    </div>
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Países Atendidos</p>
+                    </div>
+                    <div class="stat">
+                        <h3>95%</h3>
+                        <p>Clientes Satisfechos</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600" alt="Comercio Internacional">
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2 class="section-title">Servicios Especializados</h2>
+            <p class="section-subtitle">Soluciones integrales para tu expansión internacional</p>
+            
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3>Asesoría en Comercio Internacional</h3>
+                    <ul>
+                        <li>Análisis de mercados objetivo</li>
+                        <li>Estudios de viabilidad</li>
+                        <li>Regulaciones y compliance</li>
+                        <li>Documentación internacional</li>
+                        <li>Gestión aduanera</li>
+                    </ul>
+                    <div class="servicio-price">Desde $2,000 USD</div>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Brokeraje Operativo</h3>
+                    <ul>
+                        <li>Negociación con proveedores</li>
+                        <li>Gestión de contratos</li>
+                        <li>Coordinación logística</li>
+                        <li>Control de calidad</li>
+                        <li>Seguimiento de entregas</li>
+                    </ul>
+                    <div class="servicio-price">5% - 8% del valor</div>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Optimización de Operaciones</h3>
+                    <ul>
+                        <li>Reducción de costos</li>
+                        <li>Mejora de tiempos de entrega</li>
+                        <li>Gestión de riesgos</li>
+                        <li>Auditoría de procesos</li>
+                        <li>Capacitación de equipos</li>
+                    </ul>
+                    <div class="servicio-price">$150 USD/hora</div>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icon">
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <h3>Inteligencia de Mercados</h3>
+                    <ul>
+                        <li>Análisis de competencia</li>
+                        <li>Tendencias de precios</li>
+                        <li>Oportunidades emergentes</li>
+                        <li>Riesgos geopolíticos</li>
+                        <li>Recomendaciones estratégicas</li>
+                    </ul>
+                    <div class="servicio-price">$3,000 USD</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí Section -->
+    <section id="sobre-mi" class="sobre-mi">
+        <div class="container sobre-mi-container">
+            <div class="sobre-mi-image">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500" alt="Profesional">
+            </div>
+            <div class="sobre-mi-content">
+                <h2>Sobre Mí</h2>
+                <h3>+10 Años Transformando Negocios Globales</h3>
+                <p>
+                    Soy especialista en comercio internacional con experiencia comprobada en mercados de 
+                    América Latina, Asia, Europa y Norteamérica. Mi enfoque práctico y orientado a resultados 
+                    ha ayudado a más de 150 empresas a expandirse internacionalmente.
+                </p>
+                
+                <div class="skills">
+                    <div class="skill">
+                        <span>Negociación Internacional</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Logística Global</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Compliance Aduanero</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 88%"></div>
+                        </div>
+                    </div>
+                    <div class="skill">
+                        <span>Análisis de Mercados</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 92%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="certificaciones">
+                    <h4>Certificaciones</h4>
+                    <ul>
+                        <li>• Certificado en Comercio Internacional - ICC</li>
+                        <li>• Broker Internacional Certificado - FIATA</li>
+                        <li>• Especialista en Incoterms 2020</li>
+                        <li>• Auditor Líder ISO 9001:2015</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Section -->
+    <section id="testimonios" class="testimonios">
+        <div class="container">
+            <h2 class="section-title">Testimonios</h2>
+            <p class="section-subtitle">Lo que dicen mis clientes</p>
+            
+            <div class="testimonios-grid">
+                <div class="testimonio-card">
+                    <div class="testimonio-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonio-text">
+                        "Gracias a su asesoría, logramos reducir un 30% los costos de importación 
+                        y mejorar nuestros tiempos de entrega en 2 semanas. Su expertise es invaluable."
+                    </p>
+                    <div class="testimonio-author">
+                        <strong>María González</strong>
+                        <span>CEO, Importadora del Pacífico</span>
+                    </div>
+                </div>
+
+                <div class="testimonio-card">
+                    <div class="testimonio-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonio-text">
+                        "Su trabajo como broker nos permitió acceder a proveedores en Asia que 
+                        no habríamos encontrado por nuestra cuenta. Ahorramos $50,000 en el primer año."
+                    </p>
+                    <div class="testimonio-author">
+                        <strong>Carlos Rodríguez</strong>
+                        <span>Director, Tecnología Global S.A.</span>
+                    </div>
+                </div>
+
+                <div class="testimonio-card">
+                    <div class="testimonio-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonio-text">
+                        "La capacitación que recibimos fue excelente. Ahora nuestro equipo maneja 
+                        las operaciones internacionales con mucha más confianza y eficiencia."
+                    </p>
+                    <div class="testimonio-author">
+                        <strong>Ana Martínez</strong>
+                        <span>Gerente, Exportaciones Andinas</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>¿Listo para Expandir tu Negocio Globalmente?</h2>
+            <p>Agenda una consulta gratuita de 30 minutos y descubre cómo puedo ayudarte</p>
+            <a href="#contacto" class="btn btn-primary">Agendar Consulta Gratis</a>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">Hablemos sobre tu proyecto</p>
+            
+            <div class="contacto-container">
+                <div class="contacto-info">
+                    <h3>Información de Contacto</h3>
+                    
+                    <div class="contacto-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <p>contacto@globaltradeadvisor.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Teléfono</strong>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Ubicación</strong>
+                            <p>Ciudad de Panamá, Panamá</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contacto-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <strong>Horario</strong>
+                            <p>Lunes - Viernes: 8:00 - 18:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="redes-sociales">
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <form class="contacto-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="empresa">Empresa</label>
+                        <input type="text" id="empresa" name="empresa">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="servicio">Servicio de interés</label>
+                        <select id="servicio" name="servicio">
+                            <option value="">Seleccione un servicio</option>
+                            <option value="asesoria">Asesoría en Comercio Internacional</option>
+                            <option value="broker">Brokeraje Operativo</option>
+                            <option value="optimizacion">Optimización de Operaciones</option>
+                            <option value="inteligencia">Inteligencia de Mercados</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required 
+                                  placeholder="Cuéntame sobre tu proyecto o necesidad específica..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GlobalTrade Advisor</h3>
+                    <p>Expertos en comercio internacional y brokeraje operativo. Transformamos tu negocio global.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Asesoría Comercio Internacional</a></li>
+                        <li><a href="#servicios">Brokeraje Operativo</a></li>
+                        <li><a href="#servicios">Optimización de Operaciones</a></li>
+                        <li><a href="#servicios">Inteligencia de Mercados</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#sobre-mi">Sobre Mí</a></li>
+                        <li><a href="#testimonios">Testimonios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📧 contacto@globaltradeadvisor.com</p>
+                    <p>📱 +1 (555) 123-4567</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 GlobalTrade Advisor. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
